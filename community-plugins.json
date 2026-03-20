@@ -19211,7 +19211,7 @@
     "id": "ai-journal",
     "name": "AI Journal",
     "author": "John Lin",
-    "description": "Import daily private journal markdown into Obsidian daily notes",
+    "description": "Import daily private journal markdown into daily notes.",
     "repo": "John-Lin/obsidian-journal-plugin"
   }
 ]
